@@ -6,7 +6,7 @@ Activation function: the typically non-linear function (e.g. ReLU, sigmoid, tanh
 Activations/ Activation maps: The output of the activation function, also see [Feature Maps](###FeatureMaps)
  
 ### Augmentation
-Artificially increasing the number of [training examples](###TrainingSet) by transforming existing examples. Depending on the task the same transformation is applied to the labels. Typical augmentations include rotation, flipping, adding noise.
+Artificially increasing the number of [training examples](###Training-Set) by transforming existing examples. Depending on the task the same transformation is applied to the labels. Typical augmentations include rotation, flipping, adding noise.
 
 ### Auxiliary Task
 A task a network is trained on in addition to the primary task but whose output will not be used to obtain the final result. 
