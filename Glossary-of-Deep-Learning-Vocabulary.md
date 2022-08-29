@@ -39,7 +39,7 @@ A differentiable function is a function whose derivative exists at each point in
 Stopping the training process when a chosen metric indicates that performance on the [validation set](#Validation-Set) is decreasing. Early stopping is a type of [regularization](#Regularization).
 
 ### Embedding
-An embedding is a low-dimensional representation  of a high(er)-dimensional space. It can be complex and learned, for example the [Latent Space](###LatentSpace) representation of an image, or simple and fixed, for example assigning an integer index to each unique word in a set of words.
+An embedding is a low-dimensional representation  of a high(er)-dimensional space. It can be complex and learned, for example the [Latent Space](#Latent-Space) representation of an image, or simple and fixed, for example assigning an integer index to each unique word in a set of words.
 
 ### Epoch
 A full training pass over the entire [training set](#Training-Set) such that each example has been seen once. Sometimes people don’t strictly adhere to this definition and instead use it to refer to a defined number of iterations. Often the [metric](#Metrics) on the [validation set](#ValidationSet) will be evaluated after each epoch.
