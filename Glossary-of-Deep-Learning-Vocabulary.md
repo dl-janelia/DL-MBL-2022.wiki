@@ -33,7 +33,7 @@ Problem in which the labels for the different classes have significantly differe
 The space of all possible inputs to your network can be divided into regions giving you the same answer. The surfaces separating those regions from each other are called decision boundaries. For low-dimensional problems this is easy to visualize - as you did in Exercise2 - but with high-dimensional inputs like images the concept becomes increasingly abstract.
 
 ### Differentiable
-A differentiable function is a function whose derivative exists at each point in its domain. Differentiable functions are smooth, so there will be no angles or jumps. Differentiability is important in deep learning because our optimization algorithms (see [Gradient Descent](###GradientDescennt) depend on computing gradients throughout the network. Interestingly, the popular ReLU nonlinearity is actually non-differentiable. We get away with it because it’s only exactly at 0 where the gradient is not defined.
+A differentiable function is a function whose derivative exists at each point in its domain. Differentiable functions are smooth, so there will be no angles or jumps. Differentiability is important in deep learning because our optimization algorithms (see [Gradient Descent](#GradientDescent)) depend on computing gradients throughout the network. Interestingly, the popular ReLU nonlinearity is actually non-differentiable. We get away with it because it’s only exactly at 0 where the gradient is not defined.
 
 ### Early Stopping
 Stopping the training process when a chosen metric indicates that performance on the [validation set](#Validation-Set) is decreasing. Early stopping is a type of [regularization](#Regularization).
