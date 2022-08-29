@@ -42,7 +42,7 @@ Stopping the training process when a chosen metric indicates that performance on
 An embedding is a low-dimensional representation  of a high(er)-dimensional space. It can be complex and learned, for example the [Latent Space](#Latent-Space) representation of an image, or simple and fixed, for example assigning an integer index to each unique word in a set of words.
 
 ### Epoch
-A full training pass over the entire [training set](#Training-Set) such that each example has been seen once. Sometimes people don’t strictly adhere to this definition and instead use it to refer to a defined number of iterations. Often the [metric](#Metrics) on the [validation set](#ValidationSet) will be evaluated after each epoch.
+A full training pass over the entire [training set](#Training-Set) such that each example has been seen once. Sometimes people don’t strictly adhere to this definition and instead use it to refer to a defined number of iterations. Often the [metric](#Metrics) on the [validation set](#Validation-Set) will be evaluated after each epoch.
 
 ### Equivariance
 Equivariance under a transformation (e.g. translation equivariance) describes the property of a function that applying the function first and the transformation after is the same as applying the transformation first and the function after, i.e. on the transformed input. Convolutions are translationally equivariant i.e. image shift before convolution has the same effect as image shift after convolution.
